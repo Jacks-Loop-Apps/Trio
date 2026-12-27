@@ -226,11 +226,11 @@ jobs:
           # "cancelled" rather than completing successfully first.
           sleep 300
 
-  # Builds Trio on one macOS runner. Certificates are only checked and renewed if the build fails on them.
+  # Builds Trio on one Blacksmith macOS runner. Certificates are only checked and renewed if the build fails on them.
   build:
     name: Build
     needs: [check_status]
-    runs-on: xcode-27
+    runs-on: blacksmith-6vcpu-macos-27
     permissions:
       contents: write
     outputs:
